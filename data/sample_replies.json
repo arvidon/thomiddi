@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01",
+    "message": "Sounds interesting. Can we connect tomorrow?"
+  },
+  {
+    "id": "02",
+    "message": "Please remove us from your mailing list."
+  },
+  {
+    "id": "03",
+    "message": "We have ₹75,000 available. Need two Malayalam creators before Onam."
+  },
+  {
+    "id": "04",
+    "message": "Thanks, but we already work with an agency."
+  },
+  {
+    "id": "05",
+    "message": "Not now. Please reach out again in March."
+  },
+  {
+    "id": "06",
+    "message": "What exactly do you charge?"
+  },
+  {
+    "id": "07",
+    "message": "I'm away until Monday. This is an automated response."
+  },
+  {
+    "id": "08",
+    "message": "Great idea, but we cannot proceed unless you guarantee sales."
+  },
+  {
+    "id": "09",
+    "message": "Please speak to our marketing head instead."
+  },
+  {
+    "id": "10",
+    "message": "We're interested in Dubai, not India. Do you cover that?"
+  }
+]
